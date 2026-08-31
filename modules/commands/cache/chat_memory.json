@@ -1,0 +1,93 @@
+{
+    "1076111315364049": {
+        "name": "hưng",
+        "messages": [
+            {
+                "user": "100023615423115",
+                "question": "hello",
+                "answer": "Xin chào 👋 Rất vui được nói chuyện với bạn!",
+                "time": 1786860910823
+            },
+            {
+                "user": "100023615423115",
+                "question": "bạn là ai",
+                "answer": "Mình hiểu bạn đang nói về \"hello\". Bạn có thể nói rõ hơn một chút không? 🤖",
+                "time": 1786860918764
+            },
+            {
+                "user": "100023615423115",
+                "question": "không",
+                "answer": "Mình hiểu bạn đang nói về \"bạn là ai\". Bạn có thể nói rõ hơn một chút không? 🤖",
+                "time": 1786860942510
+            },
+            {
+                "user": "100023615423115",
+                "question": "ô",
+                "answer": "Mình hiểu bạn đang nói về \"không\". Bạn có thể nói rõ hơn một chút không? 🤖",
+                "time": 1786860952428
+            },
+            {
+                "user": "100023615423115",
+                "question": "không",
+                "answer": "Mình hiểu bạn đang nói về \"ô\". Bạn có thể nói rõ hơn một chút không? 🤖",
+                "time": 1786860967351
+            },
+            {
+                "user": "100023615423115",
+                "question": "bạn nhớ tên tôi không",
+                "answer": "Bạn chưa nói tên cho mình biết 😅",
+                "time": 1786861015500
+            },
+            {
+                "user": "100023615423115",
+                "question": "tôi là hưng",
+                "answer": "Được rồi 😄 Mình nhớ bạn tên là hưng.",
+                "time": 1786861025010
+            },
+            {
+                "user": "100023615423115",
+                "question": "bạn nhớ mình tên gì không",
+                "answer": "Mình là bot Messenger của bạn 🤖",
+                "time": 1786861047501
+            },
+            {
+                "user": "100023615423115",
+                "question": "mình tên gì",
+                "answer": "Mình là bot Messenger của bạn 🤖",
+                "time": 1786861058271
+            },
+            {
+                "user": "100023615423115",
+                "question": "biết rồi",
+                "answer": "Mình hiểu bạn đang nói về \"mình tên gì\". Bạn có thể nói rõ hơn một chút không? 🤖",
+                "time": 1786861066680
+            },
+            {
+                "user": "100023615423115",
+                "question": "chào bạn",
+                "answer": "Mình hiểu bạn đang nói về \"biết rồi\". Bạn có thể nói rõ hơn một chút không? 🤖",
+                "time": 1786861079970
+            },
+            {
+                "user": "100023615423115",
+                "question": "Bạn tên là gì",
+                "answer": "Mình hiểu bạn đang nói về \"chào bạn\". Bạn có thể nói rõ hơn một chút không? 🤖",
+                "time": 1786861175259
+            },
+            {
+                "user": "100023615423115",
+                "question": "xin chào",
+                "answer": "Xin chào hưng 👋 Mình vẫn nhớ bạn nhé.",
+                "time": 1786861202653
+            },
+            {
+                "user": "100023615423115",
+                "question": "1+1 bằng mấy",
+                "answer": "Mình hiểu bạn đang nói về \"xin chào\". Bạn có thể nói rõ hơn một chút không? 🤖",
+                "time": 1786861214456
+            }
+        ],
+        "lastQuestion": "1+1 bằng mấy",
+        "lastAnswer": "Mình hiểu bạn đang nói về \"xin chào\". Bạn có thể nói rõ hơn một chút không? 🤖"
+    }
+}

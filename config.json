@@ -1,0 +1,102 @@
+{
+    "language": "vi",
+    "DeveloperMode": false,
+    "autoCreateDB": true,
+    "GEMINI_API_KEY": "",
+    "GEMINI_API_KEYS": [],
+    "GEMINI_MODEL": "",
+    "GEMINI_TIMEOUT": 12000,
+    "iconUnsend": {
+        "status": true,
+        "icon": "👍"
+    },
+    "notiGroup": false,
+    "NOTIFICATION": true,
+    "NOTIFY_THREAD_ID": "1581728253598198",
+    "allowInbox": true,
+    "commandDisabled": [],
+    "eventDisabled": [],
+    "BOTNAME": "🌸",
+    "AMDIN_NAME": "",
+    "FACEBOOK_ADMIN": "https://www.facebook.com/share/19GiHamPxz/?mibextid=wwXIfr",
+    "PREFIX": ".",
+    "OPENAI_API_KEY": "",
+    "OPENAI_MODEL": "",
+    "OPENAI_TTS_MODEL": "",
+    "ADMINBOT": [
+        "100023615423115",
+        "",
+        "",
+        ""
+    ],
+    "NDH": [
+        "100023615423115",
+        ""
+    ],
+    "DATABASE": {
+        "sqlite": {
+            "storage": "data.sqlite"
+        }
+    },
+    "APPSTATEPATH": "appstate.json",
+    "FCAOption": {
+        "forceLogin": true,
+        "listenEvents": true,
+        "selfListen": false,
+        "userAgent": "Mozilla/5.0 (Linux; Android 12; M2102J20SG) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/101.0.0.0 Mobile Safari/537.36"
+    },
+    "version": "1.2.14",
+    "cave": {
+        "cooldownTime": 100000
+    },
+    "daily": {
+        "cooldownTime": 540000,
+        "rewardCoin": 500
+    },
+    "math": {
+        "WOLFRAM": "T8J8YV-H265UQ762K"
+    },
+    "menu": {
+        "autoUnsend": {
+            "status": true,
+            "timeOut": 60
+        },
+        "sendAttachments": {
+            "status": true,
+            "random": true,
+            "url": "https://i.imgur.com/LKkw8SL.jpg"
+        }
+    },
+    "minecraft": {
+        "APIKEY": ""
+    },
+    "randomname": {
+        "APIKEY": ""
+    },
+    "subnau": {
+        "APIKEY": ""
+    },
+    "tikinfo": {
+        "apikey": ""
+    },
+    "xidach": {
+        "maxPlayers": 5,
+        "normalWinBonus": 1,
+        "superWinBonus": 2,
+        "epicWinBonus": 4
+    },
+    "log": {
+        "enable": true
+    },
+    "spam": {
+        "spamDelay": 2
+    },
+    "subnautica": {
+        "APIKEY": ""
+    },
+    "adminOnly": false,
+    "geminiReply": {
+        "enable": true
+    },
+    "adminTag": true
+}

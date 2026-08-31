@@ -1,0 +1,2765 @@
+{
+  "100023615423115": {
+    "money": 117986371,
+    "pets": [
+      {
+        "id": "1787244456518_qtxp52uh1ie",
+        "petType": "dragon",
+        "name": "Rồng Lửa",
+        "icon": "🐉",
+        "element": "Lửa",
+        "level": 100,
+        "exp": 2590808,
+        "hp": 1062991,
+        "atk": 6767,
+        "def": 5147,
+        "magic": 4105,
+        "crit": 18,
+        "physical": 4889,
+        "equipment": {
+          "helmet": null,
+          "armor": null,
+          "pants": null,
+          "shoes": null,
+          "gloves": null,
+          "sword": null,
+          "bow": null
+        }
+      },
+      {
+        "id": "1787244456519_eng25yawy5o",
+        "petType": "jellyfish",
+        "name": "Sứa Băng",
+        "icon": "🪼",
+        "element": "Nước",
+        "level": 100,
+        "exp": 2587759,
+        "hp": 1065795,
+        "atk": 7316,
+        "def": 4956,
+        "magic": 4399,
+        "crit": 20,
+        "physical": 4670,
+        "equipment": {
+          "helmet": {
+            "id": "1787254215497_touybzh2mgq",
+            "type": "helmet",
+            "name": "Mũ Cổ Đại",
+            "icon": "🪖",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 10,
+            "lines": [
+              {
+                "stat": "Sát thương chuẩn",
+                "value": 187,
+                "level": 10
+              },
+              {
+                "stat": "Tỉ lệ chí mạng",
+                "value": 12,
+                "level": 10
+              },
+              {
+                "stat": "Hấp thụ",
+                "value": 14,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chí mạng",
+                "value": 79,
+                "level": 10
+              },
+              {
+                "stat": "HP",
+                "value": 2569,
+                "level": 10
+              },
+              {
+                "stat": "Trời Giáng",
+                "value": 3987,
+                "level": 10
+              },
+              {
+                "stat": "Xuyên giáp",
+                "value": 16,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương phép",
+                "value": 269,
+                "level": 10
+              }
+            ],
+            "hiddenStat": {
+              "key": "baoKich",
+              "name": "Bạo Kích",
+              "icon": "💥",
+              "value": 7
+            },
+            "ancient": true,
+            "power": 671365
+          },
+          "armor": {
+            "id": "1787365678757_gq1tucjiywi",
+            "type": "armor",
+            "name": "Giáp Cổ Đại",
+            "icon": "🛡️",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 4,
+            "lines": [
+              {
+                "stat": "Hấp thụ",
+                "value": 10,
+                "level": 4
+              },
+              {
+                "stat": "Trời Giáng",
+                "value": 3625,
+                "level": 4
+              },
+              {
+                "stat": "HP",
+                "value": 1740,
+                "level": 4
+              },
+              {
+                "stat": "Kháng phép",
+                "value": 10,
+                "level": 4
+              },
+              {
+                "stat": "Sát thương phép",
+                "value": 245,
+                "level": 4
+              },
+              {
+                "stat": "Sát thương chuẩn",
+                "value": 269,
+                "level": 4
+              }
+            ],
+            "hiddenStat": {
+              "key": "hoMenh",
+              "name": "Hộ Mệnh",
+              "icon": "🛡️",
+              "value": 7
+            },
+            "ancient": true,
+            "power": 299025
+          },
+          "pants": {
+            "id": "1787248130086_p2lo79ysaj",
+            "type": "pants",
+            "name": "Quần Cổ Đại",
+            "icon": "👖",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 10,
+            "lines": [
+              {
+                "stat": "Kháng phép",
+                "value": 15,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chí mạng",
+                "value": 57,
+                "level": 10
+              },
+              {
+                "stat": "Hấp thụ",
+                "value": 16,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chuẩn",
+                "value": 533,
+                "level": 10
+              },
+              {
+                "stat": "Trời Giáng",
+                "value": 4677,
+                "level": 10
+              },
+              {
+                "stat": "Xuyên giáp",
+                "value": 18,
+                "level": 10
+              },
+              {
+                "stat": "Tỉ lệ chí mạng",
+                "value": 10,
+                "level": 10
+              },
+              {
+                "stat": "HP",
+                "value": 1522,
+                "level": 10
+              }
+            ],
+            "hiddenStat": {
+              "key": "hoMenh",
+              "name": "Hộ Mệnh",
+              "icon": "🛡️",
+              "value": 6
+            },
+            "ancient": true,
+            "power": 668510
+          },
+          "shoes": {
+            "id": "1787253350810_xt9agxi4z8t",
+            "type": "shoes",
+            "name": "Giày Cổ Đại",
+            "icon": "👢",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 10,
+            "lines": [
+              {
+                "stat": "HP",
+                "value": 1178,
+                "level": 10
+              },
+              {
+                "stat": "Trời Giáng",
+                "value": 6822,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chuẩn",
+                "value": 523,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương phép",
+                "value": 394,
+                "level": 10
+              },
+              {
+                "stat": "Xuyên giáp",
+                "value": 17,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chí mạng",
+                "value": 55,
+                "level": 10
+              },
+              {
+                "stat": "Hấp thụ",
+                "value": 15,
+                "level": 10
+              }
+            ],
+            "hiddenStat": {
+              "key": "xuyenTam",
+              "name": "Xuyên Tâm",
+              "icon": "🗡️",
+              "value": 1670
+            },
+            "ancient": true,
+            "power": 698390
+          },
+          "gloves": {
+            "id": "1787252537195_wn30zwzryw",
+            "type": "gloves",
+            "name": "Găng Cổ Đại",
+            "icon": "🥊",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 10,
+            "lines": [
+              {
+                "stat": "Sát thương chí mạng",
+                "value": 155,
+                "level": 10
+              },
+              {
+                "stat": "Kháng phép",
+                "value": 15,
+                "level": 10
+              },
+              {
+                "stat": "Tỉ lệ chí mạng",
+                "value": 10,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chuẩn",
+                "value": 183,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương phép",
+                "value": 115,
+                "level": 10
+              },
+              {
+                "stat": "Trời Giáng",
+                "value": 6356,
+                "level": 10
+              },
+              {
+                "stat": "Hấp thụ",
+                "value": 14,
+                "level": 10
+              },
+              {
+                "stat": "HP",
+                "value": 2212,
+                "level": 10
+              }
+            ],
+            "hiddenStat": {
+              "key": "huyetSat",
+              "name": "Huyết Sát",
+              "icon": "🩸",
+              "value": 2351
+            },
+            "ancient": true,
+            "power": 702355
+          },
+          "sword": {
+            "id": "1787250474731_koi6oxg5knp",
+            "type": "sword",
+            "name": "Kiếm Cổ Đại",
+            "icon": "⚔️",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 10,
+            "lines": [
+              {
+                "stat": "Sát thương phép",
+                "value": 257,
+                "level": 10
+              },
+              {
+                "stat": "Xuyên giáp",
+                "value": 22,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chuẩn",
+                "value": 81,
+                "level": 10
+              },
+              {
+                "stat": "HP",
+                "value": 4429,
+                "level": 10
+              },
+              {
+                "stat": "Trời Giáng",
+                "value": 4290,
+                "level": 10
+              },
+              {
+                "stat": "Kháng phép",
+                "value": 28,
+                "level": 10
+              }
+            ],
+            "hiddenStat": {
+              "key": "xuyenTam",
+              "name": "Xuyên Tâm",
+              "icon": "🗡️",
+              "value": 2949
+            },
+            "ancient": true,
+            "power": 705815
+          },
+          "bow": {
+            "id": "1787249883297_8o17lzeqw59",
+            "type": "bow",
+            "name": "Cung Cổ Đại",
+            "icon": "🏹",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 10,
+            "lines": [
+              {
+                "stat": "Sát thương chuẩn",
+                "value": 149,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chí mạng",
+                "value": 74,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương phép",
+                "value": 515,
+                "level": 10
+              },
+              {
+                "stat": "HP",
+                "value": 2065,
+                "level": 10
+              },
+              {
+                "stat": "Trời Giáng",
+                "value": 3825,
+                "level": 10
+              },
+              {
+                "stat": "Kháng phép",
+                "value": 19,
+                "level": 10
+              }
+            ],
+            "hiddenStat": {
+              "key": "baoKich",
+              "name": "Bạo Kích",
+              "icon": "💥",
+              "value": 5
+            },
+            "ancient": true,
+            "power": 666495
+          }
+        }
+      },
+      {
+        "id": "1787244466799_erlgy60uw48",
+        "petType": "deer",
+        "name": "Hươu Gaia",
+        "icon": "🦌",
+        "element": "Cỏ",
+        "level": 100,
+        "exp": 2571762,
+        "hp": 1064327,
+        "atk": 7051,
+        "def": 5195,
+        "magic": 4092,
+        "crit": 18,
+        "physical": 4813,
+        "equipment": {
+          "helmet": {
+            "id": "1787290338212_iu9en8niilp",
+            "type": "helmet",
+            "name": "Mũ Cổ Đại",
+            "icon": "🪖",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 1,
+            "lines": [
+              {
+                "stat": "HP",
+                "value": 1574,
+                "level": 1
+              },
+              {
+                "stat": "Trời Giáng",
+                "value": 2145,
+                "level": 1
+              },
+              {
+                "stat": "Hấp thụ",
+                "value": 5,
+                "level": 1
+              },
+              {
+                "stat": "Sát thương chuẩn",
+                "value": 76,
+                "level": 1
+              },
+              {
+                "stat": "Sát thương phép",
+                "value": 59,
+                "level": 1
+              },
+              {
+                "stat": "Sát thương chí mạng",
+                "value": 70,
+                "level": 1
+              },
+              {
+                "stat": "Tỉ lệ chí mạng",
+                "value": 2,
+                "level": 1
+              }
+            ],
+            "hiddenStat": {
+              "key": "baoKich",
+              "name": "Bạo Kích",
+              "icon": "💥",
+              "value": 5
+            },
+            "ancient": true,
+            "power": 99335
+          },
+          "armor": null,
+          "pants": {
+            "id": "1787289605664_60nyevpbur3",
+            "type": "pants",
+            "name": "Quần Cổ Đại",
+            "icon": "👖",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 1,
+            "lines": [
+              {
+                "stat": "Sát thương chuẩn",
+                "value": 203,
+                "level": 1
+              },
+              {
+                "stat": "Tỉ lệ chí mạng",
+                "value": 2,
+                "level": 1
+              },
+              {
+                "stat": "Xuyên giáp",
+                "value": 12,
+                "level": 1
+              },
+              {
+                "stat": "Sát thương chí mạng",
+                "value": 27,
+                "level": 1
+              },
+              {
+                "stat": "Hấp thụ",
+                "value": 6,
+                "level": 1
+              },
+              {
+                "stat": "Trời Giáng",
+                "value": 1760,
+                "level": 1
+              },
+              {
+                "stat": "HP",
+                "value": 943,
+                "level": 1
+              }
+            ],
+            "hiddenStat": {
+              "key": "huyetSat",
+              "name": "Huyết Sát",
+              "icon": "🩸",
+              "value": 2990
+            },
+            "ancient": true,
+            "power": 104480
+          },
+          "shoes": {
+            "id": "1787291629080_r9kshy6l0y",
+            "type": "shoes",
+            "name": "Giày Cổ Đại",
+            "icon": "👢",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 1,
+            "lines": [
+              {
+                "stat": "Xuyên giáp",
+                "value": 6,
+                "level": 1
+              },
+              {
+                "stat": "HP",
+                "value": 1940,
+                "level": 1
+              },
+              {
+                "stat": "Kháng phép",
+                "value": 8,
+                "level": 1
+              },
+              {
+                "stat": "Sát thương phép",
+                "value": 247,
+                "level": 1
+              },
+              {
+                "stat": "Hấp thụ",
+                "value": 10,
+                "level": 1
+              },
+              {
+                "stat": "Sát thương chí mạng",
+                "value": 42,
+                "level": 1
+              }
+            ],
+            "hiddenStat": {
+              "key": "thienLoi",
+              "name": "Thiên Lôi",
+              "icon": "⚡",
+              "value": 2839
+            },
+            "ancient": true,
+            "power": 96725
+          },
+          "gloves": {
+            "id": "1787248706478_6dmsi9hqt7w",
+            "type": "gloves",
+            "name": "Găng Cổ Đại",
+            "icon": "🥊",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 1,
+            "lines": [
+              {
+                "stat": "HP",
+                "value": 1594,
+                "level": 1
+              },
+              {
+                "stat": "Xuyên giáp",
+                "value": 5,
+                "level": 1
+              },
+              {
+                "stat": "Hấp thụ",
+                "value": 6,
+                "level": 1
+              },
+              {
+                "stat": "Trời Giáng",
+                "value": 2735,
+                "level": 1
+              },
+              {
+                "stat": "Kháng phép",
+                "value": 10,
+                "level": 1
+              },
+              {
+                "stat": "Sát thương chuẩn",
+                "value": 125,
+                "level": 1
+              },
+              {
+                "stat": "Sát thương chí mạng",
+                "value": 72,
+                "level": 1
+              },
+              {
+                "stat": "Sát thương phép",
+                "value": 205,
+                "level": 1
+              }
+            ],
+            "hiddenStat": {
+              "key": "hoMenh",
+              "name": "Hộ Mệnh",
+              "icon": "🛡️",
+              "value": 11
+            },
+            "ancient": true,
+            "power": 107575
+          },
+          "sword": null,
+          "bow": {
+            "id": "1787290803507_menu8jv1g",
+            "type": "bow",
+            "name": "Cung Cổ Đại",
+            "icon": "🏹",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 1,
+            "lines": [
+              {
+                "stat": "Sát thương chuẩn",
+                "value": 91,
+                "level": 1
+              },
+              {
+                "stat": "Sát thương phép",
+                "value": 195,
+                "level": 1
+              },
+              {
+                "stat": "Xuyên giáp",
+                "value": 12,
+                "level": 1
+              },
+              {
+                "stat": "Tỉ lệ chí mạng",
+                "value": 2,
+                "level": 1
+              },
+              {
+                "stat": "Kháng phép",
+                "value": 10,
+                "level": 1
+              },
+              {
+                "stat": "Trời Giáng",
+                "value": 2017,
+                "level": 1
+              },
+              {
+                "stat": "HP",
+                "value": 990,
+                "level": 1
+              }
+            ],
+            "hiddenStat": {
+              "key": "thienLoi",
+              "name": "Thiên Lôi",
+              "icon": "⚡",
+              "value": 3462
+            },
+            "ancient": true,
+            "power": 110480
+          }
+        }
+      }
+    ],
+    "active": 1,
+    "inventory": [
+      {
+        "id": "1788180564875_08j10vppl0qv",
+        "type": "gloves",
+        "name": "Găng Cổ Đại",
+        "icon": "🥊",
+        "rarity": "Cổ đại",
+        "rarityIcon": "💎",
+        "level": 1,
+        "lines": [
+          {
+            "stat": "Kháng phép",
+            "value": 7,
+            "level": 1
+          },
+          {
+            "stat": "Tỉ lệ chí mạng",
+            "value": 1,
+            "level": 1
+          },
+          {
+            "stat": "Sát thương chí mạng",
+            "value": 58,
+            "level": 1
+          },
+          {
+            "stat": "Trời Giáng",
+            "value": 1562,
+            "level": 1
+          },
+          {
+            "stat": "HP",
+            "value": 1255,
+            "level": 1
+          },
+          {
+            "stat": "Hấp thụ",
+            "value": 6,
+            "level": 1
+          }
+        ],
+        "hiddenStat": {
+          "key": "doatMenh",
+          "name": "Đoạt Mệnh",
+          "icon": "☠️",
+          "value": 2976
+        },
+        "ancient": true,
+        "power": 103770
+      },
+      {
+        "id": "1788180759966_3t8zbbz93tc",
+        "type": "gloves",
+        "name": "Găng Cổ Đại",
+        "icon": "🥊",
+        "rarity": "Cổ đại",
+        "rarityIcon": "💎",
+        "level": 1,
+        "lines": [
+          {
+            "stat": "Tỉ lệ chí mạng",
+            "value": 5,
+            "level": 1
+          },
+          {
+            "stat": "HP",
+            "value": 507,
+            "level": 1
+          },
+          {
+            "stat": "Hấp thụ",
+            "value": 5,
+            "level": 1
+          },
+          {
+            "stat": "Sát thương chí mạng",
+            "value": 49,
+            "level": 1
+          },
+          {
+            "stat": "Trời Giáng",
+            "value": 1704,
+            "level": 1
+          },
+          {
+            "stat": "Sát thương chuẩn",
+            "value": 174,
+            "level": 1
+          },
+          {
+            "stat": "Sát thương phép",
+            "value": 206,
+            "level": 1
+          }
+        ],
+        "hiddenStat": {
+          "key": "hoMenh",
+          "name": "Hộ Mệnh",
+          "icon": "🛡️",
+          "value": 9
+        },
+        "ancient": true,
+        "power": 86545
+      },
+      {
+        "id": "1788182674571_vj51a0vgq3",
+        "type": "gloves",
+        "name": "Găng Cổ Đại",
+        "icon": "🥊",
+        "rarity": "Cổ đại",
+        "rarityIcon": "💎",
+        "level": 1,
+        "lines": [
+          {
+            "stat": "HP",
+            "value": 1745,
+            "level": 1
+          },
+          {
+            "stat": "Trời Giáng",
+            "value": 2552,
+            "level": 1
+          },
+          {
+            "stat": "Sát thương chí mạng",
+            "value": 29,
+            "level": 1
+          },
+          {
+            "stat": "Kháng phép",
+            "value": 7,
+            "level": 1
+          },
+          {
+            "stat": "Hấp thụ",
+            "value": 10,
+            "level": 1
+          },
+          {
+            "stat": "Sát thương chuẩn",
+            "value": 39,
+            "level": 1
+          }
+        ],
+        "hiddenStat": {
+          "key": "hoMenh",
+          "name": "Hộ Mệnh",
+          "icon": "🛡️",
+          "value": 9
+        },
+        "ancient": true,
+        "power": 103865
+      }
+    ]
+  },
+  "100075400862148": {
+    "money": 2000819013,
+    "pets": [
+      {
+        "id": "1787244462763_k1ao6esw9u",
+        "petType": "dragon",
+        "name": "Rồng Lửa",
+        "icon": "🐉",
+        "element": "Lửa",
+        "level": 100,
+        "exp": 1937081,
+        "hp": 1065359,
+        "atk": 6875,
+        "def": 4792,
+        "magic": 4159,
+        "crit": 18,
+        "physical": 4759,
+        "equipment": {
+          "helmet": {
+            "id": "1787450303574_yh0pfuvc8g",
+            "type": "helmet",
+            "name": "Mũ Cổ Đại",
+            "icon": "🪖",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 10,
+            "lines": [
+              {
+                "stat": "Kháng phép",
+                "value": 17,
+                "level": 10
+              },
+              {
+                "stat": "Trời Giáng",
+                "value": 3928,
+                "level": 10
+              },
+              {
+                "stat": "HP",
+                "value": 4101,
+                "level": 10
+              },
+              {
+                "stat": "Xuyên giáp",
+                "value": 14,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chí mạng",
+                "value": 127,
+                "level": 10
+              },
+              {
+                "stat": "Hấp thụ",
+                "value": 16,
+                "level": 10
+              }
+            ],
+            "hiddenStat": {
+              "key": "xuyenTam",
+              "name": "Xuyên Tâm",
+              "icon": "🗡️",
+              "value": 2850
+            },
+            "ancient": true,
+            "power": 696280
+          },
+          "armor": {
+            "id": "1787382085782_2wu6wrxos5k",
+            "type": "armor",
+            "name": "Giáp Cổ Đại",
+            "icon": "🛡️",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 10,
+            "lines": [
+              {
+                "stat": "Xuyên giáp",
+                "value": 22,
+                "level": 10
+              },
+              {
+                "stat": "Kháng phép",
+                "value": 20,
+                "level": 10
+              },
+              {
+                "stat": "Tỉ lệ chí mạng",
+                "value": 13,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương phép",
+                "value": 525,
+                "level": 10
+              },
+              {
+                "stat": "HP",
+                "value": 2129,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chuẩn",
+                "value": 163,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chí mạng",
+                "value": 138,
+                "level": 10
+              },
+              {
+                "stat": "Trời Giáng",
+                "value": 6725,
+                "level": 10
+              }
+            ],
+            "hiddenStat": {
+              "key": "doatMenh",
+              "name": "Đoạt Mệnh",
+              "icon": "☠️",
+              "value": 3398
+            },
+            "ancient": true,
+            "power": 714340
+          },
+          "pants": {
+            "id": "1787369096432_w4s3ildpp",
+            "type": "pants",
+            "name": "Quần Cổ Đại",
+            "icon": "👖",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 10,
+            "lines": [
+              {
+                "stat": "Tỉ lệ chí mạng",
+                "value": 11,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chuẩn",
+                "value": 473,
+                "level": 10
+              },
+              {
+                "stat": "Xuyên giáp",
+                "value": 22,
+                "level": 10
+              },
+              {
+                "stat": "Trời Giáng",
+                "value": 3792,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chí mạng",
+                "value": 122,
+                "level": 10
+              },
+              {
+                "stat": "HP",
+                "value": 2549,
+                "level": 10
+              }
+            ],
+            "hiddenStat": {
+              "key": "cuongNo",
+              "name": "Cuồng Nộ",
+              "icon": "🔥",
+              "value": 2131
+            },
+            "ancient": true,
+            "power": 680345
+          },
+          "shoes": {
+            "id": "1787273453455_8rju1zytt3q",
+            "type": "shoes",
+            "name": "Giày Cổ Đại",
+            "icon": "👢",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 10,
+            "lines": [
+              {
+                "stat": "Trời Giáng",
+                "value": 4589,
+                "level": 10
+              },
+              {
+                "stat": "Xuyên giáp",
+                "value": 20,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chuẩn",
+                "value": 72,
+                "level": 10
+              },
+              {
+                "stat": "Tỉ lệ chí mạng",
+                "value": 11,
+                "level": 10
+              },
+              {
+                "stat": "Kháng phép",
+                "value": 14,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chí mạng",
+                "value": 66,
+                "level": 10
+              },
+              {
+                "stat": "HP",
+                "value": 2609,
+                "level": 10
+              }
+            ],
+            "hiddenStat": {
+              "key": "cuongNo",
+              "name": "Cuồng Nộ",
+              "icon": "🔥",
+              "value": 2691
+            },
+            "ancient": true,
+            "power": 687265
+          },
+          "gloves": {
+            "id": "1787320131966_hfgi5aq76rq",
+            "type": "gloves",
+            "name": "Găng Cổ Đại",
+            "icon": "🥊",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 10,
+            "lines": [
+              {
+                "stat": "Trời Giáng",
+                "value": 6323,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chí mạng",
+                "value": 48,
+                "level": 10
+              },
+              {
+                "stat": "Hấp thụ",
+                "value": 16,
+                "level": 10
+              },
+              {
+                "stat": "Kháng phép",
+                "value": 20,
+                "level": 10
+              },
+              {
+                "stat": "HP",
+                "value": 2560,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương phép",
+                "value": 525,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chuẩn",
+                "value": 126,
+                "level": 10
+              },
+              {
+                "stat": "Xuyên giáp",
+                "value": 19,
+                "level": 10
+              }
+            ],
+            "hiddenStat": {
+              "key": "xuyenTam",
+              "name": "Xuyên Tâm",
+              "icon": "🗡️",
+              "value": 2738
+            },
+            "ancient": true,
+            "power": 710060
+          },
+          "sword": {
+            "id": "1787408104818_z0kpegfpekf",
+            "type": "sword",
+            "name": "Kiếm Cổ Đại",
+            "icon": "⚔️",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 10,
+            "lines": [
+              {
+                "stat": "Kháng phép",
+                "value": 15,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chuẩn",
+                "value": 432,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương phép",
+                "value": 147,
+                "level": 10
+              },
+              {
+                "stat": "Hấp thụ",
+                "value": 17,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chí mạng",
+                "value": 69,
+                "level": 10
+              },
+              {
+                "stat": "Xuyên giáp",
+                "value": 19,
+                "level": 10
+              },
+              {
+                "stat": "Trời Giáng",
+                "value": 6396,
+                "level": 10
+              },
+              {
+                "stat": "HP",
+                "value": 2563,
+                "level": 10
+              }
+            ],
+            "hiddenStat": {
+              "key": "xuyenTam",
+              "name": "Xuyên Tâm",
+              "icon": "🗡️",
+              "value": 2492
+            },
+            "ancient": true,
+            "power": 709040
+          },
+          "bow": {
+            "id": "1787409566885_6jy1jwq3grp",
+            "type": "bow",
+            "name": "Cung Cổ Đại",
+            "icon": "🏹",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 10,
+            "lines": [
+              {
+                "stat": "Sát thương chuẩn",
+                "value": 485,
+                "level": 10
+              },
+              {
+                "stat": "HP",
+                "value": 1889,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương phép",
+                "value": 533,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chí mạng",
+                "value": 72,
+                "level": 10
+              },
+              {
+                "stat": "Tỉ lệ chí mạng",
+                "value": 14,
+                "level": 10
+              },
+              {
+                "stat": "Trời Giáng",
+                "value": 4154,
+                "level": 10
+              },
+              {
+                "stat": "Kháng phép",
+                "value": 18,
+                "level": 10
+              },
+              {
+                "stat": "Hấp thụ",
+                "value": 14,
+                "level": 10
+              }
+            ],
+            "hiddenStat": {
+              "key": "huyetSat",
+              "name": "Huyết Sát",
+              "icon": "🩸",
+              "value": 2880
+            },
+            "ancient": true,
+            "power": 686190
+          }
+        }
+      },
+      {
+        "id": "1787244462763_dqtpbax7hcj",
+        "petType": "jellyfish",
+        "name": "Sứa Băng",
+        "icon": "🪼",
+        "element": "Nước",
+        "level": 100,
+        "exp": 1949611,
+        "hp": 1063127,
+        "atk": 7018,
+        "def": 5048,
+        "magic": 4476,
+        "crit": 20,
+        "physical": 4730,
+        "equipment": {
+          "helmet": {
+            "id": "1787245021537_pqspl7wsewg",
+            "type": "helmet",
+            "name": "Mũ Cổ Đại",
+            "icon": "🪖",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 10,
+            "lines": [
+              {
+                "stat": "Tỉ lệ chí mạng",
+                "value": 13,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chí mạng",
+                "value": 161,
+                "level": 10
+              },
+              {
+                "stat": "Xuyên giáp",
+                "value": 16,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương phép",
+                "value": 257,
+                "level": 10
+              },
+              {
+                "stat": "Kháng phép",
+                "value": 24,
+                "level": 10
+              },
+              {
+                "stat": "HP",
+                "value": 2105,
+                "level": 10
+              },
+              {
+                "stat": "Trời Giáng",
+                "value": 5551,
+                "level": 10
+              }
+            ],
+            "hiddenStat": {
+              "key": "huyetSat",
+              "name": "Huyết Sát",
+              "icon": "🩸",
+              "value": 2945
+            },
+            "ancient": true,
+            "power": 695995
+          },
+          "armor": {
+            "id": "1787253533954_9f0pswm6kwd",
+            "type": "armor",
+            "name": "Giáp Cổ Đại",
+            "icon": "🛡️",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 10,
+            "lines": [
+              {
+                "stat": "Trời Giáng",
+                "value": 6708,
+                "level": 10
+              },
+              {
+                "stat": "Kháng phép",
+                "value": 19,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương phép",
+                "value": 389,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chí mạng",
+                "value": 182,
+                "level": 10
+              },
+              {
+                "stat": "Xuyên giáp",
+                "value": 22,
+                "level": 10
+              },
+              {
+                "stat": "Tỉ lệ chí mạng",
+                "value": 12,
+                "level": 10
+              },
+              {
+                "stat": "HP",
+                "value": 2817,
+                "level": 10
+              }
+            ],
+            "hiddenStat": {
+              "key": "xuyenTam",
+              "name": "Xuyên Tâm",
+              "icon": "🗡️",
+              "value": 2444
+            },
+            "ancient": true,
+            "power": 713710
+          },
+          "pants": {
+            "id": "1787254521739_ogvh7k6trm",
+            "type": "pants",
+            "name": "Quần Cổ Đại",
+            "icon": "👖",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 10,
+            "lines": [
+              {
+                "stat": "Sát thương chuẩn",
+                "value": 267,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chí mạng",
+                "value": 149,
+                "level": 10
+              },
+              {
+                "stat": "HP",
+                "value": 3975,
+                "level": 10
+              },
+              {
+                "stat": "Xuyên giáp",
+                "value": 18,
+                "level": 10
+              },
+              {
+                "stat": "Trời Giáng",
+                "value": 6807,
+                "level": 10
+              },
+              {
+                "stat": "Kháng phép",
+                "value": 17,
+                "level": 10
+              }
+            ],
+            "hiddenStat": {
+              "key": "baoKich",
+              "name": "Bạo Kích",
+              "icon": "💥",
+              "value": 12
+            },
+            "ancient": true,
+            "power": 712390
+          },
+          "shoes": {
+            "id": "1787246558139_qejktppt56",
+            "type": "shoes",
+            "name": "Giày Cổ Đại",
+            "icon": "👢",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 10,
+            "lines": [
+              {
+                "stat": "Xuyên giáp",
+                "value": 15,
+                "level": 10
+              },
+              {
+                "stat": "Trời Giáng",
+                "value": 4914,
+                "level": 10
+              },
+              {
+                "stat": "Kháng phép",
+                "value": 24,
+                "level": 10
+              },
+              {
+                "stat": "HP",
+                "value": 1313,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương phép",
+                "value": 205,
+                "level": 10
+              },
+              {
+                "stat": "Hấp thụ",
+                "value": 14,
+                "level": 10
+              }
+            ],
+            "hiddenStat": {
+              "key": "huyetSat",
+              "name": "Huyết Sát",
+              "icon": "🩸",
+              "value": 1791
+            },
+            "ancient": true,
+            "power": 673805
+          },
+          "gloves": {
+            "id": "1787252540196_30sqr9rkzz8",
+            "type": "gloves",
+            "name": "Găng Cổ Đại",
+            "icon": "🥊",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 10,
+            "lines": [
+              {
+                "stat": "Trời Giáng",
+                "value": 6868,
+                "level": 10
+              },
+              {
+                "stat": "HP",
+                "value": 3284,
+                "level": 10
+              },
+              {
+                "stat": "Xuyên giáp",
+                "value": 12,
+                "level": 10
+              },
+              {
+                "stat": "Hấp thụ",
+                "value": 14,
+                "level": 10
+              },
+              {
+                "stat": "Kháng phép",
+                "value": 26,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chí mạng",
+                "value": 138,
+                "level": 10
+              },
+              {
+                "stat": "Tỉ lệ chí mạng",
+                "value": 12,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chuẩn",
+                "value": 564,
+                "level": 10
+              }
+            ],
+            "hiddenStat": {
+              "key": "huyetSat",
+              "name": "Huyết Sát",
+              "icon": "🩸",
+              "value": 2315
+            },
+            "ancient": true,
+            "power": 720755
+          },
+          "sword": {
+            "id": "1787249721218_lvq0tis7vvg",
+            "type": "sword",
+            "name": "Kiếm Cổ Đại",
+            "icon": "⚔️",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 10,
+            "lines": [
+              {
+                "stat": "Hấp thụ",
+                "value": 14,
+                "level": 10
+              },
+              {
+                "stat": "HP",
+                "value": 3847,
+                "level": 10
+              },
+              {
+                "stat": "Kháng phép",
+                "value": 14,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chuẩn",
+                "value": 473,
+                "level": 10
+              },
+              {
+                "stat": "Trời Giáng",
+                "value": 4042,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chí mạng",
+                "value": 149,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương phép",
+                "value": 432,
+                "level": 10
+              }
+            ],
+            "hiddenStat": {
+              "key": "huyetSat",
+              "name": "Huyết Sát",
+              "icon": "🩸",
+              "value": 2847
+            },
+            "ancient": true,
+            "power": 703945
+          },
+          "bow": {
+            "id": "1787270113839_xj03gbvgjr",
+            "type": "bow",
+            "name": "Cung Cổ Đại",
+            "icon": "🏹",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 10,
+            "lines": [
+              {
+                "stat": "Kháng phép",
+                "value": 17,
+                "level": 10
+              },
+              {
+                "stat": "HP",
+                "value": 4272,
+                "level": 10
+              },
+              {
+                "stat": "Hấp thụ",
+                "value": 17,
+                "level": 10
+              },
+              {
+                "stat": "Tỉ lệ chí mạng",
+                "value": 14,
+                "level": 10
+              },
+              {
+                "stat": "Xuyên giáp",
+                "value": 16,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương phép",
+                "value": 306,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chí mạng",
+                "value": 55,
+                "level": 10
+              },
+              {
+                "stat": "Trời Giáng",
+                "value": 3933,
+                "level": 10
+              }
+            ],
+            "hiddenStat": {
+              "key": "doatMenh",
+              "name": "Đoạt Mệnh",
+              "icon": "☠️",
+              "value": 3225
+            },
+            "ancient": true,
+            "power": 702425
+          }
+        }
+      },
+      {
+        "id": "1787244476022_fhxnrzjvjn4",
+        "petType": "bull_rally",
+        "name": "Bò Húc Rally",
+        "icon": "🐂",
+        "element": "Chiến",
+        "level": 100,
+        "exp": 1940592,
+        "hp": 1063812,
+        "atk": 7272,
+        "def": 5146,
+        "magic": 4012,
+        "crit": 15,
+        "physical": 5179,
+        "equipment": {
+          "helmet": {
+            "id": "1787319420409_i7lkq9zr5ye",
+            "type": "helmet",
+            "name": "Mũ Cổ Đại",
+            "icon": "🪖",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 10,
+            "lines": [
+              {
+                "stat": "Sát thương chuẩn",
+                "value": 89,
+                "level": 10
+              },
+              {
+                "stat": "HP",
+                "value": 2730,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương phép",
+                "value": 322,
+                "level": 10
+              },
+              {
+                "stat": "Trời Giáng",
+                "value": 5427,
+                "level": 10
+              },
+              {
+                "stat": "Kháng phép",
+                "value": 18,
+                "level": 10
+              },
+              {
+                "stat": "Xuyên giáp",
+                "value": 22,
+                "level": 10
+              }
+            ],
+            "hiddenStat": {
+              "key": "xuyenTam",
+              "name": "Xuyên Tâm",
+              "icon": "🗡️",
+              "value": 1232
+            },
+            "ancient": true,
+            "power": 692240
+          },
+          "armor": {
+            "id": "1787378681284_noou6igsjkj",
+            "type": "armor",
+            "name": "Giáp Cổ Đại",
+            "icon": "🛡️",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 10,
+            "lines": [
+              {
+                "stat": "Kháng phép",
+                "value": 24,
+                "level": 10
+              },
+              {
+                "stat": "HP",
+                "value": 3377,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chí mạng",
+                "value": 122,
+                "level": 10
+              },
+              {
+                "stat": "Tỉ lệ chí mạng",
+                "value": 13,
+                "level": 10
+              },
+              {
+                "stat": "Hấp thụ",
+                "value": 15,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chuẩn",
+                "value": 457,
+                "level": 10
+              },
+              {
+                "stat": "Trời Giáng",
+                "value": 5210,
+                "level": 10
+              }
+            ],
+            "hiddenStat": {
+              "key": "doatMenh",
+              "name": "Đoạt Mệnh",
+              "icon": "☠️",
+              "value": 3848
+            },
+            "ancient": true,
+            "power": 711420
+          },
+          "pants": {
+            "id": "1787382851387_pmz6au2czm",
+            "type": "pants",
+            "name": "Quần Cổ Đại",
+            "icon": "👖",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 10,
+            "lines": [
+              {
+                "stat": "Kháng phép",
+                "value": 20,
+                "level": 10
+              },
+              {
+                "stat": "Xuyên giáp",
+                "value": 14,
+                "level": 10
+              },
+              {
+                "stat": "Hấp thụ",
+                "value": 15,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương phép",
+                "value": 176,
+                "level": 10
+              },
+              {
+                "stat": "Tỉ lệ chí mạng",
+                "value": 11,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chuẩn",
+                "value": 455,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chí mạng",
+                "value": 182,
+                "level": 10
+              },
+              {
+                "stat": "Trời Giáng",
+                "value": 4978,
+                "level": 10
+              },
+              {
+                "stat": "HP",
+                "value": 1226,
+                "level": 10
+              }
+            ],
+            "hiddenStat": {
+              "key": "xuyenTam",
+              "name": "Xuyên Tâm",
+              "icon": "🗡️",
+              "value": 3180
+            },
+            "ancient": true,
+            "power": 686670
+          },
+          "shoes": {
+            "id": "1787383965195_dxdxr2hclst",
+            "type": "shoes",
+            "name": "Giày Cổ Đại",
+            "icon": "👢",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 10,
+            "lines": [
+              {
+                "stat": "Sát thương chí mạng",
+                "value": 44,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chuẩn",
+                "value": 103,
+                "level": 10
+              },
+              {
+                "stat": "Tỉ lệ chí mạng",
+                "value": 13,
+                "level": 10
+              },
+              {
+                "stat": "Hấp thụ",
+                "value": 16,
+                "level": 10
+              },
+              {
+                "stat": "Kháng phép",
+                "value": 15,
+                "level": 10
+              },
+              {
+                "stat": "Xuyên giáp",
+                "value": 12,
+                "level": 10
+              },
+              {
+                "stat": "Trời Giáng",
+                "value": 6362,
+                "level": 10
+              },
+              {
+                "stat": "HP",
+                "value": 4640,
+                "level": 10
+              }
+            ],
+            "hiddenStat": {
+              "key": "thienLoi",
+              "name": "Thiên Lôi",
+              "icon": "⚡",
+              "value": 2961
+            },
+            "ancient": true,
+            "power": 726855
+          },
+          "gloves": {
+            "id": "1787462105172_nydp5yrv0a",
+            "type": "gloves",
+            "name": "Găng Cổ Đại",
+            "icon": "🥊",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 10,
+            "lines": [
+              {
+                "stat": "Sát thương chí mạng",
+                "value": 149,
+                "level": 10
+              },
+              {
+                "stat": "HP",
+                "value": 4015,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương phép",
+                "value": 489,
+                "level": 10
+              },
+              {
+                "stat": "Tỉ lệ chí mạng",
+                "value": 14,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chuẩn",
+                "value": 195,
+                "level": 10
+              },
+              {
+                "stat": "Kháng phép",
+                "value": 28,
+                "level": 10
+              },
+              {
+                "stat": "Trời Giáng",
+                "value": 5980,
+                "level": 10
+              }
+            ],
+            "hiddenStat": {
+              "key": "cuongNo",
+              "name": "Cuồng Nộ",
+              "icon": "🔥",
+              "value": 1359
+            },
+            "ancient": true,
+            "power": 715495
+          },
+          "sword": {
+            "id": "1787290626392_s6fs25wpmf",
+            "type": "sword",
+            "name": "Kiếm Cổ Đại",
+            "icon": "⚔️",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 10,
+            "lines": [
+              {
+                "stat": "Trời Giáng",
+                "value": 4677,
+                "level": 10
+              },
+              {
+                "stat": "HP",
+                "value": 2398,
+                "level": 10
+              },
+              {
+                "stat": "Tỉ lệ chí mạng",
+                "value": 14,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chuẩn",
+                "value": 399,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chí mạng",
+                "value": 176,
+                "level": 10
+              },
+              {
+                "stat": "Kháng phép",
+                "value": 24,
+                "level": 10
+              },
+              {
+                "stat": "Hấp thụ",
+                "value": 16,
+                "level": 10
+              }
+            ],
+            "hiddenStat": {
+              "key": "huyetSat",
+              "name": "Huyết Sát",
+              "icon": "🩸",
+              "value": 2796
+            },
+            "ancient": true,
+            "power": 691020
+          },
+          "bow": {
+            "id": "1787379413814_cnbsvhyixcm",
+            "type": "bow",
+            "name": "Cung Cổ Đại",
+            "icon": "🏹",
+            "rarity": "Cổ đại",
+            "rarityIcon": "💎",
+            "level": 10,
+            "lines": [
+              {
+                "stat": "Sát thương chuẩn",
+                "value": 311,
+                "level": 10
+              },
+              {
+                "stat": "Kháng phép",
+                "value": 16,
+                "level": 10
+              },
+              {
+                "stat": "Tỉ lệ chí mạng",
+                "value": 12,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương chí mạng",
+                "value": 50,
+                "level": 10
+              },
+              {
+                "stat": "Trời Giáng",
+                "value": 3284,
+                "level": 10
+              },
+              {
+                "stat": "Xuyên giáp",
+                "value": 18,
+                "level": 10
+              },
+              {
+                "stat": "HP",
+                "value": 4668,
+                "level": 10
+              },
+              {
+                "stat": "Sát thương phép",
+                "value": 161,
+                "level": 10
+              }
+            ],
+            "hiddenStat": {
+              "key": "xuyenTam",
+              "name": "Xuyên Tâm",
+              "icon": "🗡️",
+              "value": 1388
+            },
+            "ancient": true,
+            "power": 692140
+          }
+        }
+      }
+    ],
+    "active": 0,
+    "inventory": [
+      {
+        "id": "1787646578881_venb8ngbg8",
+        "type": "pants",
+        "name": "Quần Cổ Đại",
+        "icon": "👖",
+        "rarity": "Cổ đại",
+        "rarityIcon": "💎",
+        "level": 1,
+        "lines": [
+          {
+            "stat": "HP",
+            "value": 1932,
+            "level": 1
+          },
+          {
+            "stat": "Kháng phép",
+            "value": 11,
+            "level": 1
+          },
+          {
+            "stat": "Sát thương chí mạng",
+            "value": 20,
+            "level": 1
+          },
+          {
+            "stat": "Tỉ lệ chí mạng",
+            "value": 1,
+            "level": 1
+          },
+          {
+            "stat": "Sát thương chuẩn",
+            "value": 217,
+            "level": 1
+          },
+          {
+            "stat": "Trời Giáng",
+            "value": 2141,
+            "level": 1
+          },
+          {
+            "stat": "Hấp thụ",
+            "value": 10,
+            "level": 1
+          }
+        ],
+        "hiddenStat": {
+          "key": "xuyenTam",
+          "name": "Xuyên Tâm",
+          "icon": "🗡️",
+          "value": 2183
+        },
+        "ancient": true,
+        "power": 114235
+      },
+      {
+        "id": "1787646891145_dwyd6ewdpfu",
+        "type": "bow",
+        "name": "Cung Cổ Đại",
+        "icon": "🏹",
+        "rarity": "Cổ đại",
+        "rarityIcon": "💎",
+        "level": 1,
+        "lines": [
+          {
+            "stat": "Trời Giáng",
+            "value": 1503,
+            "level": 1
+          },
+          {
+            "stat": "Sát thương phép",
+            "value": 83,
+            "level": 1
+          },
+          {
+            "stat": "Hấp thụ",
+            "value": 9,
+            "level": 1
+          },
+          {
+            "stat": "Tỉ lệ chí mạng",
+            "value": 5,
+            "level": 1
+          },
+          {
+            "stat": "Sát thương chí mạng",
+            "value": 37,
+            "level": 1
+          },
+          {
+            "stat": "Xuyên giáp",
+            "value": 3,
+            "level": 1
+          },
+          {
+            "stat": "HP",
+            "value": 1928,
+            "level": 1
+          }
+        ],
+        "hiddenStat": {
+          "key": "xuyenTam",
+          "name": "Xuyên Tâm",
+          "icon": "🗡️",
+          "value": 1222
+        },
+        "ancient": true,
+        "power": 101790
+      },
+      {
+        "id": "1787647746728_1fz7pararut",
+        "type": "pants",
+        "name": "Quần Cổ Đại",
+        "icon": "👖",
+        "rarity": "Cổ đại",
+        "rarityIcon": "💎",
+        "level": 1,
+        "lines": [
+          {
+            "stat": "HP",
+            "value": 1059,
+            "level": 1
+          },
+          {
+            "stat": "Kháng phép",
+            "value": 6,
+            "level": 1
+          },
+          {
+            "stat": "Trời Giáng",
+            "value": 1581,
+            "level": 1
+          },
+          {
+            "stat": "Hấp thụ",
+            "value": 7,
+            "level": 1
+          },
+          {
+            "stat": "Tỉ lệ chí mạng",
+            "value": 5,
+            "level": 1
+          },
+          {
+            "stat": "Xuyên giáp",
+            "value": 8,
+            "level": 1
+          },
+          {
+            "stat": "Sát thương phép",
+            "value": 53,
+            "level": 1
+          }
+        ],
+        "hiddenStat": {
+          "key": "baoKich",
+          "name": "Bạo Kích",
+          "icon": "💥",
+          "value": 7
+        },
+        "ancient": true,
+        "power": 87225
+      },
+      {
+        "id": "1787647854796_pebnzcbi9cr",
+        "type": "pants",
+        "name": "Quần Cổ Đại",
+        "icon": "👖",
+        "rarity": "Cổ đại",
+        "rarityIcon": "💎",
+        "level": 1,
+        "lines": [
+          {
+            "stat": "Tỉ lệ chí mạng",
+            "value": 5,
+            "level": 1
+          },
+          {
+            "stat": "Trời Giáng",
+            "value": 1804,
+            "level": 1
+          },
+          {
+            "stat": "Hấp thụ",
+            "value": 5,
+            "level": 1
+          },
+          {
+            "stat": "Kháng phép",
+            "value": 5,
+            "level": 1
+          },
+          {
+            "stat": "Sát thương chí mạng",
+            "value": 74,
+            "level": 1
+          },
+          {
+            "stat": "HP",
+            "value": 1190,
+            "level": 1
+          },
+          {
+            "stat": "Sát thương phép",
+            "value": 175,
+            "level": 1
+          },
+          {
+            "stat": "Xuyên giáp",
+            "value": 7,
+            "level": 1
+          }
+        ],
+        "hiddenStat": {
+          "key": "huyetSat",
+          "name": "Huyết Sát",
+          "icon": "🩸",
+          "value": 2570
+        },
+        "ancient": true,
+        "power": 105500
+      },
+      {
+        "id": "1787648035041_1xycjtwdxj8",
+        "type": "sword",
+        "name": "Kiếm Cổ Đại",
+        "icon": "⚔️",
+        "rarity": "Cổ đại",
+        "rarityIcon": "💎",
+        "level": 1,
+        "lines": [
+          {
+            "stat": "Xuyên giáp",
+            "value": 11,
+            "level": 1
+          },
+          {
+            "stat": "Kháng phép",
+            "value": 11,
+            "level": 1
+          },
+          {
+            "stat": "Hấp thụ",
+            "value": 5,
+            "level": 1
+          },
+          {
+            "stat": "Sát thương chuẩn",
+            "value": 98,
+            "level": 1
+          },
+          {
+            "stat": "Trời Giáng",
+            "value": 2424,
+            "level": 1
+          },
+          {
+            "stat": "Tỉ lệ chí mạng",
+            "value": 3,
+            "level": 1
+          },
+          {
+            "stat": "Sát thương phép",
+            "value": 56,
+            "level": 1
+          },
+          {
+            "stat": "HP",
+            "value": 1055,
+            "level": 1
+          }
+        ],
+        "hiddenStat": {
+          "key": "baoKich",
+          "name": "Bạo Kích",
+          "icon": "💥",
+          "value": 7
+        },
+        "ancient": true,
+        "power": 96665
+      },
+      {
+        "id": "1787648317249_vyo0hv820b",
+        "type": "armor",
+        "name": "Giáp Cổ Đại",
+        "icon": "🛡️",
+        "rarity": "Cổ đại",
+        "rarityIcon": "💎",
+        "level": 1,
+        "lines": [
+          {
+            "stat": "Xuyên giáp",
+            "value": 10,
+            "level": 1
+          },
+          {
+            "stat": "Sát thương chuẩn",
+            "value": 196,
+            "level": 1
+          },
+          {
+            "stat": "Tỉ lệ chí mạng",
+            "value": 2,
+            "level": 1
+          },
+          {
+            "stat": "Sát thương phép",
+            "value": 159,
+            "level": 1
+          },
+          {
+            "stat": "Hấp thụ",
+            "value": 9,
+            "level": 1
+          },
+          {
+            "stat": "Sát thương chí mạng",
+            "value": 45,
+            "level": 1
+          },
+          {
+            "stat": "Kháng phép",
+            "value": 14,
+            "level": 1
+          },
+          {
+            "stat": "HP",
+            "value": 1492,
+            "level": 1
+          }
+        ],
+        "hiddenStat": {
+          "key": "hoMenh",
+          "name": "Hộ Mệnh",
+          "icon": "🛡️",
+          "value": 8
+        },
+        "ancient": true,
+        "power": 79310
+      },
+      {
+        "id": "1787648425327_whc9r7o96c",
+        "type": "bow",
+        "name": "Cung Cổ Đại",
+        "icon": "🏹",
+        "rarity": "Cổ đại",
+        "rarityIcon": "💎",
+        "level": 1,
+        "lines": [
+          {
+            "stat": "Hấp thụ",
+            "value": 10,
+            "level": 1
+          },
+          {
+            "stat": "Kháng phép",
+            "value": 7,
+            "level": 1
+          },
+          {
+            "stat": "Xuyên giáp",
+            "value": 11,
+            "level": 1
+          },
+          {
+            "stat": "Sát thương chuẩn",
+            "value": 123,
+            "level": 1
+          },
+          {
+            "stat": "Sát thương phép",
+            "value": 65,
+            "level": 1
+          },
+          {
+            "stat": "Tỉ lệ chí mạng",
+            "value": 2,
+            "level": 1
+          },
+          {
+            "stat": "Sát thương chí mạng",
+            "value": 69,
+            "level": 1
+          },
+          {
+            "stat": "HP",
+            "value": 480,
+            "level": 1
+          }
+        ],
+        "hiddenStat": {
+          "key": "huyetSat",
+          "name": "Huyết Sát",
+          "icon": "🩸",
+          "value": 1253
+        },
+        "ancient": true,
+        "power": 73935
+      },
+      {
+        "id": "1787648593443_9a5430me1n5",
+        "type": "shoes",
+        "name": "Giày Cổ Đại",
+        "icon": "👢",
+        "rarity": "Cổ đại",
+        "rarityIcon": "💎",
+        "level": 1,
+        "lines": [
+          {
+            "stat": "Trời Giáng",
+            "value": 1297,
+            "level": 1
+          },
+          {
+            "stat": "Tỉ lệ chí mạng",
+            "value": 1,
+            "level": 1
+          },
+          {
+            "stat": "Sát thương chuẩn",
+            "value": 186,
+            "level": 1
+          },
+          {
+            "stat": "Sát thương phép",
+            "value": 83,
+            "level": 1
+          },
+          {
+            "stat": "Xuyên giáp",
+            "value": 6,
+            "level": 1
+          },
+          {
+            "stat": "Kháng phép",
+            "value": 8,
+            "level": 1
+          },
+          {
+            "stat": "HP",
+            "value": 741,
+            "level": 1
+          }
+        ],
+        "hiddenStat": {
+          "key": "baoKich",
+          "name": "Bạo Kích",
+          "icon": "💥",
+          "value": 5
+        },
+        "ancient": true,
+        "power": 83245
+      },
+      {
+        "id": "1787672899554_nb6rck716hp",
+        "type": "shoes",
+        "name": "Giày Cổ Đại",
+        "icon": "👢",
+        "rarity": "Cổ đại",
+        "rarityIcon": "💎",
+        "level": 1,
+        "lines": [
+          {
+            "stat": "HP",
+            "value": 595,
+            "level": 1
+          },
+          {
+            "stat": "Sát thương chí mạng",
+            "value": 22,
+            "level": 1
+          },
+          {
+            "stat": "Hấp thụ",
+            "value": 10,
+            "level": 1
+          },
+          {
+            "stat": "Kháng phép",
+            "value": 10,
+            "level": 1
+          },
+          {
+            "stat": "Tỉ lệ chí mạng",
+            "value": 1,
+            "level": 1
+          },
+          {
+            "stat": "Sát thương chuẩn",
+            "value": 132,
+            "level": 1
+          },
+          {
+            "stat": "Sát thương phép",
+            "value": 189,
+            "level": 1
+          }
+        ],
+        "hiddenStat": {
+          "key": "hoMenh",
+          "name": "Hộ Mệnh",
+          "icon": "🛡️",
+          "value": 12
+        },
+        "ancient": true,
+        "power": 69650
+      },
+      {
+        "id": "1787673382925_gdtxbzd37sr",
+        "type": "armor",
+        "name": "Giáp Cổ Đại",
+        "icon": "🛡️",
+        "rarity": "Cổ đại",
+        "rarityIcon": "💎",
+        "level": 1,
+        "lines": [
+          {
+            "stat": "Tỉ lệ chí mạng",
+            "value": 4,
+            "level": 1
+          },
+          {
+            "stat": "Trời Giáng",
+            "value": 2480,
+            "level": 1
+          },
+          {
+            "stat": "Kháng phép",
+            "value": 5,
+            "level": 1
+          },
+          {
+            "stat": "Sát thương chí mạng",
+            "value": 67,
+            "level": 1
+          },
+          {
+            "stat": "Sát thương phép",
+            "value": 250,
+            "level": 1
+          },
+          {
+            "stat": "Xuyên giáp",
+            "value": 5,
+            "level": 1
+          },
+          {
+            "stat": "HP",
+            "value": 636,
+            "level": 1
+          }
+        ],
+        "hiddenStat": {
+          "key": "cuongNo",
+          "name": "Cuồng Nộ",
+          "icon": "🔥",
+          "value": 1410
+        },
+        "ancient": true,
+        "power": 101520
+      },
+      {
+        "id": "1787673791261_rdsoba9vi3",
+        "type": "sword",
+        "name": "Kiếm Cổ Đại",
+        "icon": "⚔️",
+        "rarity": "Cổ đại",
+        "rarityIcon": "💎",
+        "level": 1,
+        "lines": [
+          {
+            "stat": "Sát thương phép",
+            "value": 197,
+            "level": 1
+          },
+          {
+            "stat": "Sát thương chuẩn",
+            "value": 118,
+            "level": 1
+          },
+          {
+            "stat": "Trời Giáng",
+            "value": 1644,
+            "level": 1
+          },
+          {
+            "stat": "Sát thương chí mạng",
+            "value": 74,
+            "level": 1
+          },
+          {
+            "stat": "Xuyên giáp",
+            "value": 5,
+            "level": 1
+          },
+          {
+            "stat": "Hấp thụ",
+            "value": 6,
+            "level": 1
+          },
+          {
+            "stat": "HP",
+            "value": 1204,
+            "level": 1
+          },
+          {
+            "stat": "Kháng phép",
+            "value": 5,
+            "level": 1
+          }
+        ],
+        "hiddenStat": {
+          "key": "cuongNo",
+          "name": "Cuồng Nộ",
+          "icon": "🔥",
+          "value": 1462
+        },
+        "ancient": true,
+        "power": 99840
+      },
+      {
+        "id": "1787674517732_s95o0s92s9",
+        "type": "helmet",
+        "name": "Mũ Cổ Đại",
+        "icon": "🪖",
+        "rarity": "Cổ đại",
+        "rarityIcon": "💎",
+        "level": 1,
+        "lines": [
+          {
+            "stat": "Xuyên giáp",
+            "value": 11,
+            "level": 1
+          },
+          {
+            "stat": "HP",
+            "value": 1539,
+            "level": 1
+          },
+          {
+            "stat": "Hấp thụ",
+            "value": 7,
+            "level": 1
+          },
+          {
+            "stat": "Sát thương chí mạng",
+            "value": 49,
+            "level": 1
+          },
+          {
+            "stat": "Tỉ lệ chí mạng",
+            "value": 3,
+            "level": 1
+          },
+          {
+            "stat": "Sát thương chuẩn",
+            "value": 94,
+            "level": 1
+          }
+        ],
+        "hiddenStat": {
+          "key": "xuyenTam",
+          "name": "Xuyên Tâm",
+          "icon": "🗡️",
+          "value": 1280
+        },
+        "ancient": true,
+        "power": 83430
+      }
+    ]
+  },
+  "100067747988148": {
+    "money": 0,
+    "pets": [],
+    "active": 0,
+    "inventory": []
+  },
+  "61593260285925": {
+    "money": 9999999999999
+  }
+}

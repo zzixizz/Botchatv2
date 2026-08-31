@@ -1,0 +1,162 @@
+[
+    {
+        "q": "Thủ đô Việt Nam là gì?",
+        "A": "Hà Nội",
+        "B": "Huế",
+        "C": "Đà Nẵng",
+        "D": "Hải Phòng",
+        "answer": "A"
+    },
+    {
+        "q": "2 + 2 bằng bao nhiêu?",
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6",
+        "answer": "B"
+    },
+    {
+        "q": "Một tuần có bao nhiêu ngày?",
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "8",
+        "answer": "C"
+    },
+    {
+        "q": "Hành tinh nào gần Mặt Trời nhất?",
+        "A": "Trái Đất",
+        "B": "Sao Kim",
+        "C": "Sao Thủy",
+        "D": "Sao Hỏa",
+        "answer": "C"
+    },
+    {
+        "q": "Ai là tác giả của Truyện Kiều?",
+        "A": "Nguyễn Trãi",
+        "B": "Nguyễn Du",
+        "C": "Nam Cao",
+        "D": "Tố Hữu",
+        "answer": "B"
+    },
+    {
+        "q": "Đại dương lớn nhất thế giới là gì?",
+        "A": "Đại Tây Dương",
+        "B": "Ấn Độ Dương",
+        "C": "Bắc Băng Dương",
+        "D": "Thái Bình Dương",
+        "answer": "D"
+    },
+    {
+        "q": "Kim loại nào có ký hiệu hóa học Au?",
+        "A": "Bạc",
+        "B": "Sắt",
+        "C": "Vàng",
+        "D": "Đồng",
+        "answer": "C"
+    },
+    {
+        "q": "Một năm thông thường có bao nhiêu ngày?",
+        "A": "364",
+        "B": "365",
+        "C": "366",
+        "D": "360",
+        "answer": "B"
+    },
+    {
+        "q": "Loài vật nào được gọi là chúa tể sơn lâm?",
+        "A": "Hổ",
+        "B": "Voi",
+        "C": "Sư tử",
+        "D": "Báo",
+        "answer": "C"
+    },
+    {
+        "q": "Nước đóng băng ở nhiệt độ bao nhiêu?",
+        "A": "0°C",
+        "B": "10°C",
+        "C": "50°C",
+        "D": "100°C",
+        "answer": "A"
+    },
+    {
+        "q": "Hành tinh chúng ta đang sống là gì?",
+        "A": "Sao Hỏa",
+        "B": "Sao Kim",
+        "C": "Trái Đất",
+        "D": "Sao Mộc",
+        "answer": "C"
+    },
+    {
+        "q": "Nước nào có hình chiếc ủng trên bản đồ?",
+        "A": "Pháp",
+        "B": "Ý",
+        "C": "Đức",
+        "D": "Tây Ban Nha",
+        "answer": "B"
+    },
+    {
+        "q": "Một giờ có bao nhiêu phút?",
+        "A": "30",
+        "B": "45",
+        "C": "60",
+        "D": "90",
+        "answer": "C"
+    },
+    {
+        "q": "Một phút có bao nhiêu giây?",
+        "A": "30",
+        "B": "60",
+        "C": "90",
+        "D": "100",
+        "answer": "B"
+    },
+    {
+        "q": "Mặt Trời mọc ở hướng nào?",
+        "A": "Tây",
+        "B": "Đông",
+        "C": "Nam",
+        "D": "Bắc",
+        "answer": "B"
+    },
+    {
+        "q": "Việt Nam thuộc khu vực nào?",
+        "A": "Đông Nam Á",
+        "B": "Tây Âu",
+        "C": "Nam Mỹ",
+        "D": "Bắc Phi",
+        "answer": "A"
+    },
+    {
+        "q": "Loài nào sau đây là động vật có vú?",
+        "A": "Cá voi",
+        "B": "Cá ngừ",
+        "C": "Cá thu",
+        "D": "Cá mập",
+        "answer": "A"
+    },
+    {
+        "q": "Màu nào được tạo ra khi trộn đỏ và vàng?",
+        "A": "Xanh",
+        "B": "Tím",
+        "C": "Cam",
+        "D": "Đen",
+        "answer": "C"
+    },
+    {
+        "q": "Hành tinh nào còn được gọi là Hành tinh Đỏ?",
+        "A": "Sao Kim",
+        "B": "Sao Hỏa",
+        "C": "Sao Mộc",
+        "D": "Sao Thủy",
+        "answer": "B"
+    },
+    {
+        "q": "Ai là người đầu tiên đặt chân lên Mặt Trăng?",
+        "A": "Neil Armstrong",
+        "B": "Yuri Gagarin",
+        "C": "Albert Einstein",
+        "D": "Thomas Edison",
+        "answer": "A"
+    }
+]

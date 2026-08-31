@@ -1,0 +1,50 @@
+{
+    "profiles": {
+        "1076111315364049": {
+            "100023615423115": {
+                "gender": "nữ"
+            }
+        }
+    },
+    "pending": {
+        "1076111315364049": {},
+        "100023615423115": {
+            "requestID": "1786886195097_xxjekg",
+            "partnerID": "61593260285925",
+            "threadID": "1076111315364049",
+            "senderReact": null,
+            "partnerReact": null
+        },
+        "61593260285925": {
+            "requestID": "1786886195097_xxjekg",
+            "partnerID": "100023615423115",
+            "threadID": "1076111315364049",
+            "senderReact": null,
+            "partnerReact": null
+        }
+    },
+    "couples": {
+        "1076111315364049": {}
+    },
+    "100023615423115": {
+        "gender": "nữ",
+        "partner": null,
+        "pending": "100067747988148",
+        "datingSince": null
+    },
+    "61593260285925": {
+        "partner": null,
+        "pending": null,
+        "datingSince": null
+    },
+    "100053798984695": {
+        "partner": null,
+        "pending": null,
+        "datingSince": null
+    },
+    "100067747988148": {
+        "partner": null,
+        "pending": "100023615423115",
+        "datingSince": null
+    }
+}
