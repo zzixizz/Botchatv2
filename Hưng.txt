@@ -1,1 +1,7 @@
-
+Anh chỉ share file cho các chú thôi nhé
+tự cài lại package-lock.json đi
+một số lệnh vẫn còn api của anh dùng được thì cứ dùng.
+api hết thì tự get
+zalo 0354235972
+file này chạy rất ổn định nói chung là không cần fix nhiều nữa.
+chúc các chú onl bot vui vẻ 
